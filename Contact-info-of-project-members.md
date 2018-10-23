@@ -5,7 +5,7 @@
   * Email : ajay@campus.uni-paderborn.de
   * Tel : +49 17629826925
 * Salma charfi 
-  * Email : salmacharfipro@gmail.com
+  * Email : charfi@campus.uni-paderborn.de
   * Tel : +49 170 8235893
 * Sriteja Kummita
   * Email : sriteja.ku@gmail.com

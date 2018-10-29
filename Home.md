@@ -8,4 +8,4 @@ One of the key factors to the proper understanding and success of the project is
 
 **Google Drive** : https://drive.google.com/open?id=1GeU-fl5qhwO4LsyNc6jFcQHHxu3LOF5E
 
-** weekly report ** : https://docs.google.com/forms/d/1xSBdODww1bBHGS29ng2cP0F_uW2FHTIw_8hgRVeq_jw/viewform?edit_requested=true
+* ** weekly report ** : https://docs.google.com/forms/d/1xSBdODww1bBHGS29ng2cP0F_uW2FHTIw_8hgRVeq_jw/viewform?edit_requested=true

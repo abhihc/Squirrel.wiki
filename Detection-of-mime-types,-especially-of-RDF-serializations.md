@@ -6,8 +6,8 @@ The RDF serialization types which have been considered are RDF/XML, Turtle, N-Tr
 
 * Finite State Automata
 Finite-state Automata is simply a state machine which can have only one initial state but can have multiple final states, transitions, and transition rules. The FSA can change from one state to another in response to some external inputs.  Any FSA has 5 tuples : 
-    1. Initial state
-    2. Set of states
+    1. Initial state.
+    2. Set of states.
     3. A set of input symbols.
     4. Transition function.
     5. Final state.

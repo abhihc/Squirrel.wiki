@@ -18,3 +18,4 @@
     * docker-compose logs | findstr error (Windows users)
     * docker-compose logs worker3 | grep info (Linux/Mac users) (gives logs for the worker3 which are of type info)
     * docker-compose logs worker3 | findstr info (Windows users)
+    * docker-compose logs -f worker1 | findstr error (For looking into the active logs)

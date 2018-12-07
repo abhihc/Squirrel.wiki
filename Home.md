@@ -11,3 +11,5 @@ One of the key factors to the proper understanding and success of the project is
 **Weekly Report**: https://docs.google.com/forms/d/1xSBdODww1bBHGS29ng2cP0F_uW2FHTIw_8hgRVeq_jw/viewform?edit_requested=true
 
 **Weekly Task-breakdown and Milestones**: https://drive.google.com/open?id=1p5Z5eiFGJhVTgIP608CwIRidqCbaPAQA
+
+**Kanboard kink** : https://kanboard.cs.uni-paderborn.de/login

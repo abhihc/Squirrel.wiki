@@ -14,5 +14,5 @@
    words. By default, grep displays the matching lines. Use grep to search for lines of text that match one or many 
    regular expressions, and outputs only the matching lines. For Windows users, instead of grep one can use findstr which 
    does a similar operation. Below are few of the commands:
-    *docker-compose logs | grep error (Linux or Mac users)
-    *docker-compose logs | findstr error (Windows users)
+    * docker-compose logs | grep error (Linux or Mac users)
+    * docker-compose logs | findstr error (Windows users)

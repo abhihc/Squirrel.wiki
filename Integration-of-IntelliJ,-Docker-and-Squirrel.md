@@ -16,3 +16,5 @@
    does a similar operation. Below are few of the commands:
     * docker-compose logs | grep error (Linux or Mac users)
     * docker-compose logs | findstr error (Windows users)
+    * docker-compose logs worker3 | grep info (Linux/Mac users) (gives logs for the worker3 which are of type info)
+    * docker-compose logs worker3 | findstr info (Windows users)

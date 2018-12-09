@@ -16,6 +16,12 @@
    does a similar operation. Below are few of the commands:
     * docker-compose logs | grep error (Linux or Mac users)
     * docker-compose logs | findstr error (Windows users)
-    * docker-compose logs worker3 | grep info (Linux/Mac users) (gives logs for the worker3 which are of type info)
+    * docker-compose logs worker3 | grep info (Linux/Mac users) (gives logs for the worker3 (for eg) which are of type info)
     * docker-compose logs worker3 | findstr info (Windows users)
-    * docker-compose logs -f worker1 | findstr error (For looking into the active logs)
+    * docker-compose logs -f worker1 | findstr error (For looking into the active logs by using the -f option)
+6. Solution for debugging the errors:
+    * Firstly, copy the docker logs to a file namely, filename.log using the below command: (Note: the parameter -f is for 
+      live log monitoring. 
+      * docker-compose logs -f | grep -in error >> logs/mylog.log
+    * Secondly, eliminate the errors which are already reported by using them as a string by the below command.
+      * grep -Evi “string_1|string_2|string3...” mylog.log

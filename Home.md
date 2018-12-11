@@ -1,3 +1,4 @@
+
 **Welcome to the Crawler wiki!**
 
 One of the key factors to the proper understanding and success of the project is the wiki page. This wiki page describes what is crawler and how crawler works and also about our project work organization.
@@ -12,4 +13,4 @@ One of the key factors to the proper understanding and success of the project is
 
 **Weekly Task-breakdown and Milestones**: https://drive.google.com/open?id=1p5Z5eiFGJhVTgIP608CwIRidqCbaPAQA
 
-**Kanboard kink** : https://kanboard.cs.uni-paderborn.de/login
+**Kanboard link** : https://kanboard.cs.uni-paderborn.de/login

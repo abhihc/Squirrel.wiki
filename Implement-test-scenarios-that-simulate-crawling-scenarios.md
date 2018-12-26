@@ -8,6 +8,7 @@ This article is about Implementing test scenarios that in turn simulate crawling
 Technique which determines whether our test cases are actually covering the application code and how much code is exercised when we run those testcases. Writing as many test cases as possible to cover the application code.
 
 **Technical Description for the Solutions of the Task** 
+
 Implement the test scenarios for the classes in which the methods need to be tested and run the test coverage of the complete project. 
 
 **Few Classes for which the test scenarios is implemented**

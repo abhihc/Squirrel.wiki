@@ -1,5 +1,4 @@
-
-* IntelliJ which can also be called an intelligent version of the eclipse can be availed for free in https://www.jetbrains.com/idea/download/#section=windows under university account login.
+* IntelliJ which can also be called an intelligent version of the eclipse can be availed for **free** in https://www.jetbrains.com/idea/download/#section=windows under university account login.
 
 * To make the Docker up and running Hyper-V should be enabled in windows.
 

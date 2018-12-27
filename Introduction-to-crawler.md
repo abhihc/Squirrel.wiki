@@ -1,5 +1,5 @@
 * Why crawling? 
-->Because to make life easier.
+->To make life easier.
 
 So if you want to read today’s financial news directly from your email inbox, you could simply subscribe to the provider’s like Google's RSS feed or BBC RSS feed. Similarly, your system or application could also use a provider’s API to get up to date about stock market prices. 
 

@@ -17,4 +17,4 @@ Any FSA has 5 tuples :
     3. A set of input symbols.
     4. Transition function.
     5. Final state.
-
+![rdfxml_finitestate_automata](https://user-images.githubusercontent.com/38499532/51035657-f9bc4680-15aa-11e9-9cc9-11103ef80a14.PNG)

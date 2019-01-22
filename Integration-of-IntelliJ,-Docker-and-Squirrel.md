@@ -8,7 +8,7 @@
 3. Creating the individual images for worker and frontier:  
    * docker build -t squirrel.worker -f Dockerfile.worker .
    * docker build -t squirrel.frontier -f Dockerfile.frontier .
-4. Finally to compose docker image: docker-compose -f docker-compose.yml up 
+4. Finally to compose docker image: docker-compose -f docker-compose-sparql.yml up 
 5. The grep command is used to search text or searches the given file for lines containing a match to the given strings or 
    words. By default, grep displays the matching lines. Use grep to search for lines of text that match one or many 
    regular expressions, and outputs only the matching lines. For Windows users, instead of grep one can use findstr which 

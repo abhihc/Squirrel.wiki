@@ -11,16 +11,18 @@ HtmlUnit is a "GUI-Less browser for Java programs", it is intended to be used pr
 * It is typically used for testing purposes or to retrieve information from web sites and can also be configured to simulate specific Browser
 
 # In Web Scraping
-You don’t need to use HtmlUnit just for your own websites. It’s a browser, after all: you can use it to navigate through any web you like, send and retrieve data as needed. Fetching, parsing, storing and analyzing data from websites is the process known as web scraping and HtmlUnit can help you with the fetching and parsing parts.
+You can use it to navigate through any web, send and retrieve data as needed. Fetching, parsing, storing and analyzing data from websites.
 
-# HtmlUnit vs Selenium
-Selenium and HtmlUnit difference: HtmlUnit is a java based implementation of a WebBrowser without a GUI and a way to simulate a browser for testing purposes and Selenium-WebDriver makes direct calls to the browser using each browser’s native support for automation. we can see that HtmlUnit provides API without GUI possibility for automation whereas WebDriver provides internal browsers' possibilities for automation. HtmlUnit is currently the fastest and most lightweight implementation of WebDriver
 
-# JavaScript Support 
+# HtmlUnit Implementation 
+HtmlUnit implementation in Squirrel is available under the **HtmlScraper**.
+The implementation handles portals with Javascript content and portals with pagination. Therefore, yaml files will be checked for each portal.
+* For Javascript case: When loading the list of datasets, some portal provide a javascript button to click so it can load the rest of the list. In the method, the button is clicked and time out is set up for the page to load until it reached the disabled state.
+* For Pagination: The list of the datasets is divided between several pages with pagination functionality. the button next of the pagination has to be clicked which has a link for the next page. In the method, the link of the "next" button is being clicked to load the next page.
 
-HtmlUnit provides excellent JavaScript support, simulating the behavior of the configured browser (Firefox or Internet Explorer). It uses the Rhino JavaScript engine for the core language (plus workarounds for some Rhino bugs) and provides the implementation for the objects specific to execution in a browser.
-JavaScript code is executed just like in normal browsers when the page loads or when an handler is triggered
-The unit tests of some well-known JavaScript libraries are included in HtmlUnit's own unit tests
+
+
+
 
 # Sources
 * Link: http://htmlunit.sourceforge.net/.

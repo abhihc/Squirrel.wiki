@@ -14,5 +14,8 @@ A fascinating process is working behind, something you would be very interested 
 * What is crawling?
 The most important thing if you want to build a search engine, we need to have a corpus, for example, a world wide web. To build a corpus for the search engine we use a basic idea of crawling the web which is a web crawler. A web crawler is a program that collects the content from the web. Web crawlers also are known as robots, spiders, worms, walkers, and wanderers which are almost as old as the Web itself.
 
-* Typical Structure of a web crawler : https://drive.google.com/open?id=16r7O2jfyLVXPYO3POg2drh12kJ0Fugie
+* Typical Structure of a web crawler :
+
+ ![typical_structure_of_a_web_crawler](https://user-images.githubusercontent.com/38499532/51906013-32d62280-23c3-11e9-90b2-451587fa7caf.png)
+
 To begin a web crawler we need to find a starting point to start. From seed pages, extract the links(URL). By indexing and compressing store the content flow and then extract links from HTML pages. At last resolve all the URL's.
